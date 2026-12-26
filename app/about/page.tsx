@@ -42,7 +42,7 @@ const CAREER = [
 const STACKS = [
   { label: '주력', items: ['Vue.js 2/3', 'Nuxt.js 2/3/4', 'TypeScript', 'JavaScript'] },
   { label: '그 외 프레임워크', items: ['Next.js (App Router)', 'React 19'] },
-  { label: '상태관리 / 데이터', items: ['Pinia', 'Vuex', 'Zustand', 'TanStack Query'] },
+  { label: '상태관리 / 데이터', items: ['Pinia', 'Vuex', 'TanStack Query'] },
   { label: 'UI / 스타일', items: ['TailwindCSS', 'Element Plus', 'TipTap', 'Storybook'] },
   { label: '결제 / 연동', items: ['Toss Payments', 'Supabase', 'Airbridge', 'GTM'] },
   {

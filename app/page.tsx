@@ -37,18 +37,18 @@ const CAREER = [
 const HIGHLIGHTS = [
   {
     project: '유심사몰 인증',
-    role: '4종 소셜 로그인 통합 인증 설계·구현',
+    role: '4종 소셜 로그인 통합 인증 플로우 설계·적용',
     tech: '만료 JWT 로그인 루프 방어 (exp 판정 · 쿠키 수명 제한)',
   },
   {
     project: '세일즈 파트너스 포털',
-    role: '역할 기반 권한 관리 설계 · 대량 개통 프론트엔드 담당',
+    role: '역할 기반 권한 관리 설계 · 유심 대량 개통 프론트엔드 담당',
     tech: 'CSV → Excel 전환 · ICCID 처리',
   },
   {
     project: '공항 송영(TA)',
     role: '예약 서비스 프론트엔드 개발 (팀 프로젝트)',
-    tech: '항공편 조회 실패 시 수기 입력 폴백 · 24시간 리드타임 검사 · 8개 공항 확장',
+    tech: '항공편 조회 실패 시 수기 입력 폴백 · 18시간 리드타임 검사 · 8개 공항 확장',
   },
 ];
 
@@ -74,7 +74,7 @@ export default function Home() {
         </h1>
         <p className="mt-7 max-w-2xl text-base text-muted sm:text-lg">
           Vue/Nuxt 기반 4년 이상의 실무 경험으로, 유심사몰의 인증·결제·SSR 성능을 맡았습니다.
-          Turborepo 모노레포 설계와 Next.js 전환에 참여하고, 제휴사 웹 재구축을 프론트엔드 단독으로 맡았습니다.
+          Turborepo 모노레포 기반 Next.js 전환에 참여하고, 제휴사 웹 재구축을 프론트엔드 단독으로 맡았습니다.
         </p>
         <div className="mt-9 flex flex-wrap gap-3">
           <Link
