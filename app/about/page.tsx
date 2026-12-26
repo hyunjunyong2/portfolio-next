@@ -44,6 +44,7 @@ const STACKS = [
   { label: '그 외 프레임워크', items: ['Next.js (App Router)', 'React 19'] },
   { label: '상태관리 / 데이터', items: ['Pinia', 'Vuex', 'TanStack Query'] },
   { label: 'UI / 스타일', items: ['TailwindCSS', 'Element Plus', 'TipTap', 'Storybook'] },
+  { label: '백엔드', items: ['NestJS', 'TypeORM', '기존 API 확장'] },
   { label: '결제 / 연동', items: ['Toss Payments', 'Supabase', 'Airbridge', 'GTM'] },
   {
     label: '인프라 / 도구',

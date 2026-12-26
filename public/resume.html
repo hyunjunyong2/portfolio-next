@@ -193,6 +193,7 @@
           <li>공항 송영(TA) 예약·Toss 결제 플로우 구현 (운영 반영)</li>
           <li>다건구매 결제 구현 — 승인 결과가 불확실하면 재승인 차단, 0원 주문은 같은 멱등키로만 재시도 (운영 반영)</li>
           <li>파트너 전용 쿠폰 노출 필터 구현, 공지사항 개편 (운영 반영), ESLint/Prettier 도입</li>
+          <li>팀이 운영하는 NestJS 판매 내역 API 확장 — 저장 구조가 다른 신·구 주문의 구매·연장·충전을 하나의 쿼리로 집계 (운영 반영)</li>
         </ul>
       </div>
 
@@ -231,6 +232,7 @@
         <ul>
           <li>성능 개선 — @iconify/vue 직접 의존성 제거(nuxt-icon 통일), 대시보드·관리처 API 중복 호출 제거, 폰트 자체 호스팅(woff2 preload), 하이드레이션 오류 수정</li>
           <li>다국어(i18n) 구조 제거와 레거시·API 정리 리팩토링 — 변경 파일 183개, 순감 약 1만 줄</li>
+          <li>직원 휴직·복귀 기능을 어드민 화면부터 NestJS API까지 구현 — 로그인 제한, 기존 세션 만료, 트랜잭션·잠금으로 동시 변경 처리</li>
           <li>TipTap 에디터 이미지 리사이징, 원가관리 페이지 신규 개발, 파트너스 전용 쿠폰 개발, 리브랜딩 어드민 UI 개발(운영 반영), 전역 HTTP 오류 처리, CLAUDE.md 컨벤션 정립</li>
         </ul>
       </div>
@@ -321,6 +323,10 @@
     <div class="skill-row">
       <span class="skill-label">UI / 스타일</span>
       <span class="skill-value">TailwindCSS, Element Plus, TipTap, Storybook</span>
+    </div>
+    <div class="skill-row">
+      <span class="skill-label">백엔드</span>
+      <span class="skill-value">NestJS, TypeORM (기존 API 확장)</span>
     </div>
     <div class="skill-row">
       <span class="skill-label">결제 / 연동</span>

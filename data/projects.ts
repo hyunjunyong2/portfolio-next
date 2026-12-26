@@ -35,6 +35,7 @@ export const projects: Project[] = [
       'Figma 기준으로 Button·BottomSheet·Tab·TextFields 등 디자인 시스템 컴포넌트를 제작하고 홈·상품 상세·결제·마이페이지·공지사항을 리브랜딩 시안에 맞춰 구현해 2026년 12월 운영에 배포했습니다. 레이어 없는 전역 position 선언이 Tailwind absolute/fixed를 무력화하던 문제를 8개 파일 14곳에서 찾아 수정했습니다.',
       '공항 송영(TA) 예약 3단계와 Toss 결제 플로우를 구현해 운영에 배포했습니다. 소개 이미지를 WebP로 분할하고 첫 이미지 preload와 정적 자산 압축을 적용했습니다. preload·압축 적용 전후를 로컬 목업으로 측정한 결과 모바일 느린 4G LCP가 약 48% 개선됐습니다.',
       '파트너 전용 쿠폰 필터링과 다건구매 결제를 구현해 운영에 반영했습니다. 승인 응답이 유실되거나 결과가 불확실하면 재승인을 차단하고, 0원 주문은 같은 멱등키로만 재시도하도록 구현해 배포했습니다. 이 복구 동작은 단위 테스트와 운영 실거래로 확인했습니다. 공지사항도 새 시안과 서버 페이지네이션으로 개편했습니다.',
+      '팀이 운영하는 NestJS 판매 내역 API를 확장해, 저장 구조가 다른 신·구 주문의 구매·연장·충전을 하나의 쿼리로 집계하고 관리 화면에 주문유형을 표시했습니다.',
       'ESLint·Prettier를 도입하고, 결제·주문 로직은 단위 테스트로 검증했습니다.',
       'AI 코딩 도구(Claude Code)를 개발 전반에 활용했습니다. 설계 문서(docs/)를 먼저 정리한 뒤 구현하고, 측정 결과와 미검증 범위를 문서로 남기는 방식으로 개발했습니다.',
     ],
@@ -45,10 +46,11 @@ export const projects: Project[] = [
       '결제(Toss)·다건구매 주문 플로우 설계 및 구현',
       '디자인 시스템 컴포넌트 구현 및 리브랜딩 화면 개발',
       '파트너 전용 쿠폰 필터·다건구매 결제·공지사항 개편 (운영 반영)',
+      '판매 내역 API 확장 (NestJS) 및 관리 화면 주문유형 표시',
       'AI 코딩 도구 활용 문서 선행 개발 (설계 문서, 테스트 검증)',
     ],
 
-    tech: ['Nuxt 4', 'Vue 3', 'TypeScript', 'Tailwind CSS 4', 'Pinia', 'Toss Payments', 'Supabase', 'GitHub Actions', 'Claude Code'],
+    tech: ['Nuxt 4', 'Vue 3', 'TypeScript', 'Tailwind CSS 4', 'Pinia', 'Toss Payments', 'Supabase', 'NestJS', 'GitHub Actions', 'Claude Code'],
   },
 
   {
@@ -150,6 +152,7 @@ export const projects: Project[] = [
       '대시보드·관리처 API 중복 호출을 제거했습니다.',
       '다국어(i18n) 구조 제거와 레거시·API 정리 리팩토링을 진행했습니다(변경 파일 183개, 순감 약 1만 줄).',
       '파트너스 전용 쿠폰 생성과 쿠폰 적용 상품명 검증기를 구현하고, 파트너스 리브랜딩 어드민(상품·타임세일·여행 서비스·eSIM 지원 기종 관리, 공동 로고 합성) UI를 개발해 운영에 배포했습니다. 공통 HTTP 모듈을 $fetch.create 래퍼로 바꿔 네트워크 끊김·5xx 전역 알림을 구현했습니다.',
+      '직원 휴직·복귀 기능을 어드민 화면부터 NestJS API까지 구현했습니다. 휴직 처리 시 로그인을 제한하고 기존 세션을 만료시키며, 트랜잭션과 잠금으로 동시 변경을 처리했습니다.',
       'TipTap 리치 에디터에 드래그로 크기를 조절하는 이미지 리사이징을 구현했습니다.',
       'CLAUDE.md로 프론트엔드 코딩 컨벤션을 문서화하고 Vercel 빌드·타입 오류를 정리했습니다.',
     ],
@@ -161,10 +164,11 @@ export const projects: Project[] = [
       'TipTap 에디터 이미지 리사이징 구현',
       '원가관리 페이지 신규 개발 및 API 연동',
       '쿠폰 사용처 확장·입력 검증 및 파트너스 리브랜딩 어드민 UI 개발',
+      '직원 휴직·복귀 기능 구현 (어드민 화면, NestJS API)',
       '코딩 컨벤션(CLAUDE.md) 정립 및 빌드 안정화',
     ],
 
-    tech: ['Nuxt3', 'Element Plus', 'TipTap', 'Nuxt-Icon', 'Pinia'],
+    tech: ['Nuxt3', 'Element Plus', 'TipTap', 'Nuxt-Icon', 'Pinia', 'NestJS', 'TypeORM'],
   },
 
   {
